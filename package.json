@@ -1,0 +1,25 @@
+{
+  "name": "oc-gtm-demo",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "launch": "tsx src/launcher.ts",
+    "dev": "tsx src/controller.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@hono/node-server": "^1.13.0",
+    "@novnc/novnc": "^1.7.0",
+    "@opencomputer/sdk": "^0.6.2",
+    "hono": "^4.6.0",
+    "playwright": "^1.56.1",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/ws": "^8.5.13",
+    "tsx": "^4.21.0",
+    "typescript": "^5.4.0"
+  }
+}
